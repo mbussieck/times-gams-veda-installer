@@ -2,7 +2,7 @@
 
 This repository builds and provides the Windows installer for **TIMES/GAMS/Veda** (`TIMES_GAMS_Veda-setup.exe`), which bundles:
 
-- [**GAMS**](https://www.gams.com) with the solvers CBC, CONOPT, COPT, CPLEX, Gurobi, HiGHS, Ipopt, IPOPTH, MINOS, MOSEK, SCIP, SoPlex and Xpress,
+- [**GAMS**](https://www.gams.com) with the solvers CBC, CONOPT, COPT, CPLEX, Gurobi, HiGHS, Ipopt, IPOPTH, MILES, MINOS, MOSEK, RESHOP, SCIP, SHOT, SoPlex and Xpress,
 - [**Veda 2.0**](https://github.com/kanors-emr/Veda2.0-Installation), the localhost edition,
 - a standalone **Python** (downloaded with [uv](https://docs.astral.sh/uv/)) with the [**GAMSPy**](https://github.com/GAMS-dev/gamspy) package.
 

@@ -114,8 +114,8 @@ jobs:
       - name: Install GAMSPy solvers
         shell: pwsh
         run: |
-          # CPLEX and CONOPT come with gamspy_base
-          $solvers = "highs", "cbc", "ipopt", "scip", "soplex", "copt", "gurobi", "mosek", "xpress", "minos", "ipopth"
+          # CPLEX and CONOPT come with gamspy_base. Veda's runs set MILES, SHOT and RESHOP as default solvers.
+          $solvers = "highs", "cbc", "ipopt", "scip", "soplex", "copt", "gurobi", "mosek", "xpress", "minos", "ipopth", "miles", "shot", "reshop"
           $gamspy = Join-Path (Split-Path $env:PYTHON) "Scripts\gamspy.exe"
           & $gamspy install solver @solvers
           if ($LASTEXITCODE -ne 0) { throw "Could not install the solvers" }
