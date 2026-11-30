@@ -10,7 +10,7 @@ This installer has been designed to ease the onboarding process of the ETSAP TIM
 
 ## Installation
 
-This [video](https://github.com/mbussieck/times-gams-veda-installer/blob/main/video.mp4) shows the entire installation process.
+This [video](https://cloud.gams.com/s/xJ3mTNRyxcqNJK6) shows the entire installation process.
 
 Download the installer from the [latest release](https://github.com/mbussieck/times-gams-veda-installer/releases/latest/download/TIMES_GAMS_Veda-setup.exe).
 
